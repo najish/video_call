@@ -1,0 +1,43 @@
+.user-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+.user-layout > .header {
+  flex-shrink: 0;
+  height: 60px;
+  background: linear-gradient(90deg, #2c3e50, #34495e);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Body container */
+.user-layout-body {
+  flex: 1;
+  display: flex;
+  height: calc(100vh - 60px);
+}
+
+/* Main content */
+.user-layout-content {
+  flex: 1;
+  background-color: #f5f7fa;
+  overflow-y: auto;
+  margin-left: 260px;
+  /* Hide scrollbar */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.user-layout-content::-webkit-scrollbar {
+  display: none;
+}

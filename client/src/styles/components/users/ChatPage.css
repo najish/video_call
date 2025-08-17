@@ -1,0 +1,112 @@
+.chat-user {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* full viewport height */
+  background: #f4f4f8;
+  font-family: Arial, sans-serif;
+}
+
+/* Message history (scrollable area) */
+.chat-history {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* Message bubbles */
+.chat-message {
+  max-width: 70%;
+  padding: 0.6rem 1rem;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+/* Your messages */
+.chat-message.me {
+  align-self: flex-end;
+  background: #007bff;
+  color: white;
+  border-bottom-right-radius: 2px;
+}
+
+/* Other messages */
+.chat-message.other {
+  align-self: flex-start;
+  background: #e5e5ea;
+  color: #000;
+  border-bottom-left-radius: 2px;
+}
+
+/* Fixed form at bottom */
+.chat-form {
+  display: flex;
+  padding: 0.5rem;
+  border-top: 1px solid #ddd;
+  background: #fff;
+  position: sticky;
+  bottom: 0;
+}
+
+/* Input field */
+.chat-form .message {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+  font-size: 14px;
+  margin-right: 0.5rem;
+}
+
+/* Send button */
+.chat-form input[type="submit"] {
+  padding: 0.5rem 1rem;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.chat-form input[type="submit"]:hover {
+  background: #0056b3;
+}
+
+/* Scrollbar styling (optional) */
+.chat-history::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-history::-webkit-scrollbar-thumb {
+  background: #bbb;
+  border-radius: 4px;
+}
+
+
+
+.chat-message {
+  max-width: 70%;
+  padding: 0.6rem 1rem;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.4;
+  word-wrap: break-word;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-message .message-text {
+  margin-bottom: 2px;
+}
+
+.chat-message .message-time {
+  font-size: 0.65rem;
+  color: #666;
+  align-self: flex-end; /* right-aligned */
+}
